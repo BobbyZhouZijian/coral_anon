@@ -1,3 +1,5 @@
+![Demo](assets/demo.gif)
+
 ### Supported Agents
 
 Coral works with any coding agent that can run as a subprocess and interact via the terminal. Currently supported:
